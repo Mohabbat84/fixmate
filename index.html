@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local service booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="navbox logo-box">
+          <img src="All icons/logo.png" alt="logo" id="logo" />
+        </div>
+        <input type="checkbox" id="menu-toggle" style="display: none;">
+        <label for="menu-toggle" class="hamburger-menu">Menu</label>
+        <div class="navbox tabs-box">
+          <a href="#" id="home" class="navtabs">home</a>
+          <a href="" id="about" class="navtabs">about</a>
+          <a href="#service-sec" id="services" class="navtabs">services</a>
+          <a href="#my-bookings" id="my-booking" class="navtabs">My Bookings</a>
+          <a href="" id="contact" class="navtabs">contact</a>
+        </div>
+      </nav>
+    </header>
+    <section class="hero">
+      <h1>book local services easily</h1>
+      <p>find trusted professionals near you</p>
+      <form class="hero-form">
+        <div class="hero-inputs">
+          <input type="text" id="searchInput" placeholder="Search services..." />
+          <input type="text" id="" placeholder="Enter location..." />
+        </div>
+        <button type="button" class="book-now">book now</button>
+      </form>
+    </section>
+    <section id="service-sec" class="services">
+      <h2>our services</h2>
+      <div class="cardsbox">
+        <div class="card">
+          <img
+            src="All icons/car-driving-seat-icon.png"
+            alt="Driving"
+            class="icons"
+            id="driving"
+          />
+          <p>driving</p>
+          <button type="button" class="book-service" data-service="Driving">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/construction-engineer-line-icon.png"
+            alt="Construction Worker"
+            class="icons"
+            id="constructionWorker"
+          />
+          <p>Construction Worker</p>
+          <button type="button" class="book-service" data-service="Construction Worker">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/hammer-line-icon.png"
+            alt="Carpenter"
+            class="icons"
+            id="carpenter"
+          />
+          <p>carpenter</p>
+          <button type="button" class="book-service" data-service="Carpenter">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/housekeeping-icon.png"
+            alt="Cleaner"
+            class="icons"
+            id="cleaner"
+          />
+          <p>cleaner</p>
+          <button type="button" class="book-service" data-service="Cleaner">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/light-lightbulb-icon.png"
+            alt="Electrician"
+            class="icons"
+            id="electrician"
+          />
+          <p>electrician</p>
+          <button type="button" class="book-service" data-service="Electrician">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/mouse-icon.png"
+            alt="cyber cafe"
+            class="icons"
+            id="cybercafe"
+          />
+          <p>cyber cafe</p>
+          <button type="button" class="book-service" data-service="Cyber cafe">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/pipeline-outline-icon.png"
+            alt="Plumber"
+            class="icons"
+            id="plumber"
+          />
+          <p>plumber</p>
+          <button type="button" class="book-service" data-service="Plumber">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/ratchet-wrench-outline-icon.png"
+            alt="Machenic"
+            class="icons"
+            id="machenic"
+          />
+          <p>machenic</p>
+          <button type="button" class="book-service" data-service="Machenic">book now</button>
+        </div>
+        <div class="card">
+          <img
+            src="All icons/services-ac-icon.png"
+            alt="AC Repair"
+            class="icons"
+            id="acrepair"
+          />
+          <p>AC Repair</p>
+          <button type="button" class="book-service" data-service="AC Repair">book now</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="work-flow">
+      <h2>how it works</h2>
+      <div class="flow-cards">
+        <div class="step">
+          <img src="All icons/search-icon.png" alt="Search" />
+          <p class="step-title">find what you want</p>
+          <p class="step-desc">Find the service you need in seconds</p>
+        </div>
+        <div class="step">
+          <img src="All icons/checkmark-boy-user-icon.png" alt="Select" />
+          <p class="step-title">pick the best option</p>
+          <p class="step-desc">Compare and select the best professional</p>
+        </div>
+        <div class="step">
+          <img
+            src="All icons/checkmark-date-calendar-icon.png"
+            alt="Schedule"
+          />
+          <p class="step-title">confirm & relax</p>
+          <p class="step-desc">Confirm your booking and sit back</p>
+        </div>
+      </div>
+    </section>
+
+     <section id="my-bookings">
+      <div class="booking-header">
+        <h2>My Bookings</h2>
+        <button id="clearAllBtn">Clear All</button>
+      </div>
+        <div id="bookingList" class="booking-list">
+          <p class="no-booking">
+            No bookings yet.
+          </p>
+        </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>About</h3>
+          <p>Your trusted partner for local services</p>
+        </div>
+        <div class="footer-box">
+          <h3>Quick Links</h3>
+          <a href="#">Home</a>
+          <a href="#service-sec">Services</a>
+          <a href="#how">How It Works</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-box">
+          <h4>Contact</h4>
+          <a href="tel:+916264272462"> +91 6264272462 </a>
+          <a href="mailto:support@bookservicehub.com">
+            support@bookservicehub.com
+          </a>
+        </div>
+      </div>
+    </footer>
+    <div id="bookingModal" class="modal">
+      <div class="modal-content">
+        <h3 id="serviceTitle"></h3>
+        <input type="text" id="bookingName" placeholder="Your Name..." />
+        <input type="text" id="bookingLocation" placeholder="Location..." />
+        <button type="submit" id="confirmBookingBtn">Confirm Booking</button>
+        <button type="submit" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
